@@ -1,0 +1,5 @@
+{
+  "typeCheckingMode": "strict",
+  "venv": ".venv/",
+  "reportMissingTypeStubs": "none"
+}
